@@ -23,7 +23,7 @@
 Теперь мы есть и на Литрес!https://www.litres.ru/podcast/leo-dummer/strashilki-71234161/</itunes:summary>
         <itunes:image href="https://podster.fm/image-storage/713785/conversions/DycW4vFcnM5aO9qo-3xl.jpg" />
                                     <itunes:category text="History" />
-                            <itunes:explicit>True</itunes:explicit>
+                            <itunes:explicit>true</itunes:explicit>
         <language>ru</language>
         <copyright>2026 © Страшилки. Все права защищены.</copyright>
         <generator>Podster</generator>
@@ -43,7 +43,7 @@
                 
                 <itunes:summary><![CDATA[<p>Автор историии: Ольга Рэйн</p>]]></itunes:summary>
                 <itunes:duration>26:24</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Клювы</title>
@@ -61,7 +61,7 @@
                 
                 <itunes:summary><![CDATA[<p>Автор истории: Максим Кабир</p>]]></itunes:summary>
                 <itunes:duration>30:01</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Не говори папе</title>
@@ -79,7 +79,7 @@
                 
                 <itunes:summary><![CDATA[<p>Автор истории: Игорь Шанин</p>]]></itunes:summary>
                 <itunes:duration>22:02</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Арзамас-116</title>
@@ -97,7 +97,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>55:13</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>А что у нас на ужин?</title>
@@ -115,7 +115,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Арина Ностаева]]></itunes:summary>
                 <itunes:duration>10:50</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Пальцы</title>
@@ -133,7 +133,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Shorstov]]></itunes:summary>
                 <itunes:duration>18:17</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Оптимист</title>
@@ -151,7 +151,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: MrSamodelkin]]></itunes:summary>
                 <itunes:duration>21:56</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Разложение</title>
@@ -169,7 +169,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Ричард Сэксон (Richard Saxon)<p>Перевод: Johnsey </p>]]></itunes:summary>
                 <itunes:duration>11:54</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Приютский ангел</title>
@@ -187,7 +187,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Герман Шендеров]]></itunes:summary>
                 <itunes:duration>59:19</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Mind Eraser 3000</title>
@@ -205,7 +205,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Роман Черный (Chainsaw)]]></itunes:summary>
                 <itunes:duration>16:02</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Я люблю тебя</title>
@@ -223,7 +223,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Герман Шендеров]]></itunes:summary>
                 <itunes:duration>53:19</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Не впускай их</title>
@@ -241,7 +241,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Coney-IslandQueen<p>Перевод: Johnsey</p>]]></itunes:summary>
                 <itunes:duration>21:50</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Недавно мне написала моя бывшая, и теперь я хочу умереть</title>
@@ -259,7 +259,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Натанариэль Лиат]]></itunes:summary>
                 <itunes:duration>18:20</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Продлёнка</title>
@@ -277,7 +277,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Герман Шендеров]]></itunes:summary>
                 <itunes:duration>42:13</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Виртуальная машина</title>
@@ -295,7 +295,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Герман Шендеров]]></itunes:summary>
                 <itunes:duration>54:43</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Староверы</title>
@@ -313,7 +313,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Пётр Перминов]]></itunes:summary>
                 <itunes:duration>27:59</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Люди</title>
@@ -331,7 +331,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Илья Объедков]]></itunes:summary>
                 <itunes:duration>21:43</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>8 марта</title>
@@ -349,7 +349,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Zerkalo]]></itunes:summary>
                 <itunes:duration>24:54</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Папа придёт</title>
@@ -367,7 +367,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Александр Матюхин]]></itunes:summary>
                 <itunes:duration>31:11</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Последний спуск</title>
@@ -385,7 +385,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: darkreader]]></itunes:summary>
                 <itunes:duration>39:17</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Жертва</title>
@@ -403,7 +403,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Андрей Субочев]]></itunes:summary>
                 <itunes:duration>15:48</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Обет молчания</title>
@@ -421,7 +421,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Михаил Северный]]></itunes:summary>
                 <itunes:duration>07:22</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Письмо старшему брату</title>
@@ -439,7 +439,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Baboolya]]></itunes:summary>
                 <itunes:duration>15:59</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Павлиноглазка</title>
@@ -457,7 +457,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Элллль]]></itunes:summary>
                 <itunes:duration>14:59</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Твари</title>
@@ -475,7 +475,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Дмитрий Костюкевич]]></itunes:summary>
                 <itunes:duration>05:46</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Одеяло</title>
@@ -493,7 +493,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Мрак Лисеев]]></itunes:summary>
                 <itunes:duration>25:57</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>В плену ледяных узоров</title>
@@ -511,7 +511,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Дмитрий Темнов]]></itunes:summary>
                 <itunes:duration>19:37</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Папа</title>
@@ -529,7 +529,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: OrioN]]></itunes:summary>
                 <itunes:duration>23:29</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Третий объект</title>
@@ -547,7 +547,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Estellan]]></itunes:summary>
                 <itunes:duration>16:16</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Последнее дно</title>
@@ -565,7 +565,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Кузьмин Михаил]]></itunes:summary>
                 <itunes:duration>25:32</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Миллиард лет тюрьмы (совместно с подкастом «Страшные?Истории»)</title>
@@ -583,7 +583,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Стивен Марлоу<p>Выпуск озвучен совместно с подкастом «Страшные?Истории»</p><p>Я. Музыка: https://music.yandex.ru/album/16873809?ref_id=F45B5AD8-D8CA-41F4-A0EB-F48E25715059&amp;utm_medium=copy_link</p><p>Телеграм-канал:https://t.me/creepystoriesvoice </p><p>VK - https://vk.com/creepystoriesvoice</p><p>Так же Boosty: https://boosty.to/creepystoriesvoice</p><p>YouTube: https://www.youtube.com/channel/UC7eZfuCDhmZf47n6pgNYLXg</p><p><br /></p>]]></itunes:summary>
                 <itunes:duration>22:30</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Кунак-Сурут</title>
@@ -601,7 +601,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Hagen]]></itunes:summary>
                 <itunes:duration>25:43</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Таверна у трех дорог (совместно с подкастом «Страшные?Истории»)</title>
@@ -619,7 +619,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Ядров Вячеслав<p>Выпуск озвучен совместно с подкастом «Страшные?Истории»</p><p>Я. Музыка: https://music.yandex.ru/album/16873809?ref_id=F45B5AD8-D8CA-41F4-A0EB-F48E25715059&amp;utm_medium=copy_link</p><p>Телеграм-канал:https://t.me/creepystoriesvoice </p><p>VK - https://vk.com/creepystoriesvoice</p><p>Так же Boosty: https://boosty.to/creepystoriesvoice<br /></p><p>YouTube: https://www.youtube.com/channel/UC7eZfuCDhmZf47n6pgNYLXg</p><p><br /></p><p><br /></p>]]></itunes:summary>
                 <itunes:duration>13:58</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Чернокнижник</title>
@@ -637,7 +637,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Алан Кранк]]></itunes:summary>
                 <itunes:duration>44:57</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Огни большого города</title>
@@ -655,7 +655,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>23:27</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Хуже, чем смерть</title>
@@ -673,7 +673,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Максим Кабир]]></itunes:summary>
                 <itunes:duration>22:57</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Собака в амбаре</title>
@@ -691,7 +691,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Shorstov]]></itunes:summary>
                 <itunes:duration>23:15</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Мальчик, который всё делал неправильно</title>
@@ -709,7 +709,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Andrey]]></itunes:summary>
                 <itunes:duration>03:04</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Выстрел</title>
@@ -727,7 +727,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Евгений Долматович]]></itunes:summary>
                 <itunes:duration>33:22</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Сева едет в Диснейленд</title>
@@ -745,7 +745,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Арина Ностаева]]></itunes:summary>
                 <itunes:duration>27:45</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Двадцать шагов</title>
@@ -763,7 +763,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Артем Сидоров]]></itunes:summary>
                 <itunes:duration>07:31</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Свет дали?</title>
@@ -781,7 +781,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Кристина Муратова]]></itunes:summary>
                 <itunes:duration>19:02</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Фиалочка</title>
@@ -799,7 +799,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Gallows Bird]]></itunes:summary>
                 <itunes:duration>19:51</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Тайна тела</title>
@@ -817,7 +817,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Евгений Шорстов]]></itunes:summary>
                 <itunes:duration>25:49</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Оно приходит с громом</title>
@@ -835,7 +835,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Сергей Мартинович]]></itunes:summary>
                 <itunes:duration>26:42</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Ради отца</title>
@@ -853,7 +853,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Snow Den]]></itunes:summary>
                 <itunes:duration>25:31</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Совпадения</title>
@@ -871,7 +871,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Олеся Головацкая]]></itunes:summary>
                 <itunes:duration>12:47</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Наказание</title>
@@ -889,7 +889,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Edwin Crowe]]></itunes:summary>
                 <itunes:duration>09:10</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Отрава</title>
@@ -907,7 +907,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Игорь Шанин]]></itunes:summary>
                 <itunes:duration>26:29</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Лабиринты</title>
@@ -925,7 +925,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: AvgustSavs]]></itunes:summary>
                 <itunes:duration>15:08</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Только в темноте</title>
@@ -943,7 +943,7 @@
                 
                 <itunes:summary><![CDATA[Источник: ffatal]]></itunes:summary>
                 <itunes:duration>06:51</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Нет справедливости в этом прогнившем мире</title>
@@ -961,7 +961,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: russwa]]></itunes:summary>
                 <itunes:duration>10:47</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Прощение</title>
@@ -979,7 +979,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: jija_gl]]></itunes:summary>
                 <itunes:duration>25:36</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Ели мясо мужики</title>
@@ -997,7 +997,7 @@
                 
                 <itunes:summary><![CDATA[История по мотива песни группы КиШ «Ели мясо мужики»<p>Автор истории: Дмитрий Стаин</p>]]></itunes:summary>
                 <itunes:duration>08:33</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>То, что от нас осталось (2 часть)</title>
@@ -1015,7 +1015,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Игорь Шанин<p>Источник: https://kriper.net/creepystory/12892-то-что-от-нас-осталось.html</p>]]></itunes:summary>
                 <itunes:duration>22:34</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>То, что от нас осталось (1 часть)</title>
@@ -1033,7 +1033,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Игорь Шанин<p>Источник: https://kriper.net/creepystory/12892-то-что-от-нас-осталось.html</p>]]></itunes:summary>
                 <itunes:duration>26:01</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Куница</title>
@@ -1051,7 +1051,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>15:10</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Вернуться</title>
@@ -1069,7 +1069,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Abracadavre]]></itunes:summary>
                 <itunes:duration>20:40</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Видеокассеты</title>
@@ -1087,7 +1087,7 @@
                 
                 <itunes:summary><![CDATA[<br />]]></itunes:summary>
                 <itunes:duration>20:18</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Сэнди не было три дня</title>
@@ -1105,7 +1105,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: chewingskin<p>Перевод: Timkinut</p>]]></itunes:summary>
                 <itunes:duration>18:30</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Бабка</title>
@@ -1123,7 +1123,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Серафима Ананасова<p>Источник: mrakoteka.ru</p>]]></itunes:summary>
                 <itunes:duration>23:56</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Две могилы</title>
@@ -1141,7 +1141,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Илья Быков (Yootooev)]]></itunes:summary>
                 <itunes:duration>18:09</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Притворяясь мёртвым</title>
@@ -1159,7 +1159,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Konstantin Creep]]></itunes:summary>
                 <itunes:duration>14:32</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Света на всех не хватит</title>
@@ -1177,7 +1177,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Вад Аске (Thronde)<p>Автор частушек в конце выпуска: Аделина Краевая</p><p>Источник: mrakoteka.ru</p>]]></itunes:summary>
                 <itunes:duration>16:02</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Ущипните меня</title>
@@ -1195,7 +1195,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Тверской Ронин<p>Источник: mrakoteka.ru</p>]]></itunes:summary>
                 <itunes:duration>20:51</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Темнота вредит здоровью</title>
@@ -1213,7 +1213,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Снайпер]]></itunes:summary>
                 <itunes:duration>13:43</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Три четверти красного</title>
@@ -1231,7 +1231,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Максим Кабир]]></itunes:summary>
                 <itunes:duration>31:45</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Подвал больницы</title>
@@ -1249,7 +1249,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>13:25</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Семь</title>
@@ -1267,7 +1267,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Pennywise]]></itunes:summary>
                 <itunes:duration>14:10</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Собака перестала лаять</title>
@@ -1285,7 +1285,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Арина Ностаева<p>https://vk.com/panacotaforcota</p><p><br /></p><p>🎧 NightTimeTV — это уникальный канал, где каждый может погрузиться в мир страшных историй, представленных в необычайно уютной и красивой обстановке.</p><p>Tg: https://t.me/nighttimetv<br /></p><p>Ссылка на YouTube - https://www.youtube.com/@nighttime.channel<br /></p><p>Я. Музыка - https://music.yandex.ru/album/36046310</p>]]></itunes:summary>
                 <itunes:duration>21:12</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>14 минут</title>
@@ -1303,7 +1303,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: leit]]></itunes:summary>
                 <itunes:duration>16:24</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Пожалуйста, пусть он умрёт</title>
@@ -1321,7 +1321,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Роман Чёрный (Chainsaw)]]></itunes:summary>
                 <itunes:duration>31:10</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Художник</title>
@@ -1339,7 +1339,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Mr. Nos]]></itunes:summary>
                 <itunes:duration>17:39</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Если вы вооружены и находитесь на станции метро Гленмонт -пристрелите меня, пожалуйста</title>
@@ -1357,7 +1357,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: sarcasonomicon<p>Перевод: Анна Крестовская, команда r/nosleep по-русски</p><p>Оригинальное название: If you’re armed and at the Glenmont metro, please shoot me</p>]]></itunes:summary>
                 <itunes:duration>21:37</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Считалочка</title>
@@ -1375,7 +1375,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Mr. Nos]]></itunes:summary>
                 <itunes:duration>24:08</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Крикун</title>
@@ -1393,7 +1393,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Алексей Гибер]]></itunes:summary>
                 <itunes:duration>20:18</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Тебе здесь понравится</title>
@@ -1411,7 +1411,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Weasel]]></itunes:summary>
                 <itunes:duration>28:18</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Моё поле</title>
@@ -1429,7 +1429,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: NightCall]]></itunes:summary>
                 <itunes:duration>07:59</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Гадёныш</title>
@@ -1447,7 +1447,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Виктор Потапов]]></itunes:summary>
                 <itunes:duration>17:52</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Смерть ведьмы</title>
@@ -1465,7 +1465,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Zhan]]></itunes:summary>
                 <itunes:duration>14:05</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Гарпунщики</title>
@@ -1483,7 +1483,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Токарев Сергей]]></itunes:summary>
                 <itunes:duration>23:33</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Это будет твоя оградка</title>
@@ -1501,7 +1501,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>08:49</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Глотка (2 часть)</title>
@@ -1519,7 +1519,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Ю. Нестеренко]]></itunes:summary>
                 <itunes:duration>15:39</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Глотка (1 часть)</title>
@@ -1537,7 +1537,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Ю. Нестеренко<p>2 часть ждите через неделю </p>]]></itunes:summary>
                 <itunes:duration>20:27</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>О том, как в бане подменяют (2 часть)</title>
@@ -1555,7 +1555,7 @@
                 
                 <itunes:summary><![CDATA[История из книги Василия Тихова «страшные сказки»<p>Все дополнительные материалы: словарик, иллюстрации-будут в тг канале. Ссылка есть в описании подкаста </p><p><br /></p><p>👉 Слушайте выпуски Тюремного подкаста на:<br /></p><p>• ютубе: https://clck.ru/3EkCHo</p><p>• Яндекс.Музыке: https://clck.ru/3EkC3e</p><p>• Apple podcasts: https://clck.ru/3EkCQm</p><p>• других подкаст-платформах:</p><p>https://turemniy.mave.digital</p>]]></itunes:summary>
                 <itunes:duration>21:40</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>О том, как в бане подменяют 1 часть</title>
@@ -1573,7 +1573,7 @@
                 
                 <itunes:summary><![CDATA[История из книги Василия Тихова «страшные сказки»<p>Страшные сказки, рассказанные дедом Егором, крестьянином бывшего Чердынского уезда Пермской губернии</p><p>Все дополнительные материалы: словарик, иллюстрации-будут в тг канале. Ссылка есть в описании подкаста </p>]]></itunes:summary>
                 <itunes:duration>25:07</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>За обиды не прощают</title>
@@ -1591,7 +1591,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>07:30</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Новое поколение растет</title>
@@ -1609,7 +1609,7 @@
                 
                 <itunes:summary><![CDATA[Бонусный, праздничный и немного юморной выпуск<br />]]></itunes:summary>
                 <itunes:duration>02:49</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Незнакомец</title>
@@ -1627,7 +1627,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>07:38</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Мирки</title>
@@ -1645,7 +1645,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>11:01</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Девочка со спичками</title>
@@ -1663,7 +1663,7 @@
                 
                 <itunes:summary><![CDATA[Сказка Ханса Кристиана Андерсена]]></itunes:summary>
                 <itunes:duration>06:32</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Скорбный перегон</title>
@@ -1681,7 +1681,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Олег Кожин]]></itunes:summary>
                 <itunes:duration>19:31</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Усадьба на холме</title>
@@ -1699,7 +1699,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>11:45</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Кукольник</title>
@@ -1717,7 +1717,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Денис Пономарёв]]></itunes:summary>
                 <itunes:duration>08:45</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Последний звонок</title>
@@ -1735,7 +1735,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>08:01</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Нечто</title>
@@ -1753,7 +1753,7 @@
                 
                 <itunes:summary><![CDATA[Автор: Макс Сонин]]></itunes:summary>
                 <itunes:duration>08:51</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Парк «Happy Hours»</title>
@@ -1771,7 +1771,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Мария Ковальчук]]></itunes:summary>
                 <itunes:duration>10:35</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>История Дэна Потрошителя</title>
@@ -1789,7 +1789,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>15:48</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Тайна четырех</title>
@@ -1807,7 +1807,7 @@
                 
                 <itunes:summary><![CDATA[Автор: Марк Крам]]></itunes:summary>
                 <itunes:duration>17:52</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>7 аномальных зон России</title>
@@ -1825,7 +1825,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>06:23</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Не проси о помощи в темноте</title>
@@ -1843,7 +1843,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>08:13</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Трасса Е-105</title>
@@ -1861,7 +1861,7 @@
                 
                 <itunes:summary><![CDATA[Автор: Дмитрий Стаин<p>https://t.me/WriterDarkStain</p><p><br /></p>]]></itunes:summary>
                 <itunes:duration>12:44</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>По ту сторону</title>
@@ -1879,7 +1879,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>09:49</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>У двух кошек</title>
@@ -1897,7 +1897,7 @@
                 
                 <itunes:summary><![CDATA[Легенда о двух кошках будет в телеграм канале]]></itunes:summary>
                 <itunes:duration>15:12</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Случайные попутчики</title>
@@ -1915,7 +1915,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>12:25</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Мой</title>
@@ -1933,7 +1933,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Дмитрий Стаин<p>https://t.me/WriterDarkStain</p>]]></itunes:summary>
                 <itunes:duration>07:02</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Кот-хранитель</title>
@@ -1951,7 +1951,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>07:54</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Думаешь, там кто-нибудь есть?</title>
@@ -1969,7 +1969,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>13:47</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Детские гробы</title>
@@ -1987,7 +1987,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>13:16</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Бег</title>
@@ -2005,7 +2005,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>03:23</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Глаза ребенка</title>
@@ -2023,7 +2023,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>18:00</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Кладбищенская история</title>
@@ -2041,7 +2041,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Дмитрий Стаин<p>https://t.me/WriterDarkStain<br /></p><p><br /></p>]]></itunes:summary>
                 <itunes:duration>06:53</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Мигрень</title>
@@ -2059,7 +2059,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>12:21</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Телефон доверия</title>
@@ -2077,7 +2077,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>10:27</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Впусти, милок, погреться</title>
@@ -2095,7 +2095,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>11:58</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Бессонница</title>
@@ -2113,7 +2113,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>11:43</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Мистер Пугало</title>
@@ -2131,7 +2131,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>14:39</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Вечером на кафедре</title>
@@ -2149,7 +2149,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>07:37</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Слипстоун</title>
@@ -2167,7 +2167,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>08:44</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Бестселлер</title>
@@ -2185,7 +2185,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>07:57</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Смерть красавицы</title>
@@ -2203,7 +2203,7 @@
                 
                 <itunes:summary><![CDATA[Автор: Марьяна Романова]]></itunes:summary>
                 <itunes:duration>09:25</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Глаза страха (совместно с подкастом «Черная книга», ссылки в описании)</title>
@@ -2221,7 +2221,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Марк Крам<p>Выпуск сделан совместно с подкастом «Черная книга»</p><p>Я. Музыка https://music.yandex.ru/album/23531818?utm_medium=copy_link</p><p>ВК. https://vk.com/blackbookvoice</p><p>Тг. https://t.me/blackbookvoice</p>]]></itunes:summary>
                 <itunes:duration>15:39</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Моя вина</title>
@@ -2239,7 +2239,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>11:39</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Мистер Бигл (совместно с подкастом «Черная книга», ссылки в описании)</title>
@@ -2257,7 +2257,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Дмитрий Стаин https://t.me/WriterDarkStain<p>Выпуск сделан совместно с подкастом «Черная книга»</p><p>Я. Музыка https://music.yandex.ru/album/23531818?utm_medium=copy_link</p><p>ВК. https://vk.com/blackbookvoice</p><p>Тг. https://t.me/blackbookvoice</p>]]></itunes:summary>
                 <itunes:duration>08:02</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Пустыня</title>
@@ -2275,7 +2275,7 @@
                 
                 <itunes:summary><![CDATA[Автор: Дмитрий Стаин https://t.me/WriterDarkStain]]></itunes:summary>
                 <itunes:duration>12:21</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Кладбище домашних авто</title>
@@ -2293,7 +2293,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>17:21</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Дневники</title>
@@ -2311,7 +2311,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>11:33</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Русалка</title>
@@ -2329,7 +2329,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>15:36</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Сквозь ад</title>
@@ -2347,7 +2347,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>07:42</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Манок</title>
@@ -2365,7 +2365,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>06:01</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Колодец</title>
@@ -2383,7 +2383,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>09:28</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Дружба по интересам</title>
@@ -2401,7 +2401,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>14:29</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Вечный попутчик</title>
@@ -2419,7 +2419,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>03:42</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Я вернусь</title>
@@ -2437,7 +2437,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>10:30</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Тот, кто живет под кроватью</title>
@@ -2455,7 +2455,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>14:51</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Чужая кровь</title>
@@ -2473,7 +2473,7 @@
                 
                 <itunes:summary><![CDATA[Автор:Николай Айнмиллер]]></itunes:summary>
                 <itunes:duration>07:37</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Воспоминания смерти</title>
@@ -2491,7 +2491,7 @@
                 
                 <itunes:summary><![CDATA[Автор: Дмитрий Стаин https://t.me/WriterDarkStain]]></itunes:summary>
                 <itunes:duration>12:09</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>21 апреля</title>
@@ -2509,7 +2509,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>16:31</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Дневник выжившего</title>
@@ -2527,7 +2527,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>11:10</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Ужас Хэмпшира</title>
@@ -2545,7 +2545,7 @@
                 
                 <itunes:summary><![CDATA[Автор: Марк Крам]]></itunes:summary>
                 <itunes:duration>14:43</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Расплата</title>
@@ -2563,7 +2563,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>08:03</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Зато я выжил</title>
@@ -2581,7 +2581,7 @@
                 
                 <itunes:summary><![CDATA[Автор истории: Денис Пономарёв]]></itunes:summary>
                 <itunes:duration>10:44</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Пробуждение</title>
@@ -2599,7 +2599,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>04:01</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Неудача браконьера</title>
@@ -2617,7 +2617,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>09:29</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Приятного аппетита, дорогая</title>
@@ -2635,7 +2635,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>15:28</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Урок истории</title>
@@ -2653,7 +2653,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>07:35</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>13 апреля 1945-го</title>
@@ -2671,7 +2671,7 @@
                 
                 <itunes:summary><![CDATA[Автор: Титов Дима]]></itunes:summary>
                 <itunes:duration>16:44</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Невеста палача</title>
@@ -2689,7 +2689,7 @@
                 
                 <itunes:summary><![CDATA[Автор: Дмитрий Стаин https://t.me/WriterDarkStain]]></itunes:summary>
                 <itunes:duration>13:01</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Молчун</title>
@@ -2707,7 +2707,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>17:39</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Эверест</title>
@@ -2725,7 +2725,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>08:07</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Его убили</title>
@@ -2743,7 +2743,7 @@
                 
                 <itunes:summary><![CDATA[<p><br /></p><p><br /></p>]]></itunes:summary>
                 <itunes:duration>05:26</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Запах ванили</title>
@@ -2761,7 +2761,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>10:53</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Неприятные соседи</title>
@@ -2779,7 +2779,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>13:25</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>За что вы меня похоронили?</title>
@@ -2797,7 +2797,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>04:59</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Сторож</title>
@@ -2815,7 +2815,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>09:56</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Часовня</title>
@@ -2833,7 +2833,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>13:10</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Отвернись</title>
@@ -2851,7 +2851,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>03:55</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Мне так не хватало матери…</title>
@@ -2869,7 +2869,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>08:28</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Папочка</title>
@@ -2887,7 +2887,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>15:31</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Розыгрыш удался</title>
@@ -2905,7 +2905,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>05:29</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Елена Стивенсон</title>
@@ -2923,7 +2923,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>07:59</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Чернобыль. Запретная зона</title>
@@ -2941,7 +2941,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>10:21</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Назови своё имя</title>
@@ -2959,7 +2959,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>12:47</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Они</title>
@@ -2977,7 +2977,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>04:19</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Металлический ужас</title>
@@ -2995,7 +2995,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>06:11</itunes:duration>
-                <itunes:explicit>False</itunes:explicit>
+                <itunes:explicit>false</itunes:explicit>
                             </item>
                     <item>
                 <title>Империя трупов ( 3 часть )</title>
@@ -3013,7 +3013,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>05:30</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Империя трупов ( 2 часть )</title>
@@ -3031,7 +3031,7 @@
                 
                 <itunes:summary><![CDATA[Автор не добавил описания]]></itunes:summary>
                 <itunes:duration>09:53</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Империя трупов ( 1 часть )</title>
@@ -3049,7 +3049,7 @@
                 
                 <itunes:summary><![CDATA[Империя трупов ( 1 часть ) by Дарья]]></itunes:summary>
                 <itunes:duration>05:21</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Тук-тук-тук</title>
@@ -3067,7 +3067,7 @@
                 
                 <itunes:summary><![CDATA[Тук-тук-тук by Дарья]]></itunes:summary>
                 <itunes:duration>05:59</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Сжираемые заживо</title>
@@ -3085,7 +3085,7 @@
                 
                 <itunes:summary><![CDATA[Сжираемые заживо by Дарья]]></itunes:summary>
                 <itunes:duration>10:51</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Камера пыток</title>
@@ -3103,7 +3103,7 @@
                 
                 <itunes:summary><![CDATA[Камера пыток by Дарья]]></itunes:summary>
                 <itunes:duration>05:59</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Соседка</title>
@@ -3121,7 +3121,7 @@
                 
                 <itunes:summary><![CDATA[Соседка by Дарья]]></itunes:summary>
                 <itunes:duration>08:58</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Звонок</title>
@@ -3139,7 +3139,7 @@
                 
                 <itunes:summary><![CDATA[Звонок by Дарья]]></itunes:summary>
                 <itunes:duration>09:31</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Письмо из пустой квартиры</title>
@@ -3157,7 +3157,7 @@
                 
                 <itunes:summary><![CDATA[Письмо из пустой квартиры by Дарья]]></itunes:summary>
                 <itunes:duration>09:27</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Любимый</title>
@@ -3175,7 +3175,7 @@
                 
                 <itunes:summary><![CDATA[Любимый by Дарья]]></itunes:summary>
                 <itunes:duration>05:16</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Ночной гость</title>
@@ -3193,7 +3193,7 @@
                 
                 <itunes:summary><![CDATA[Ночной гость by Дарья]]></itunes:summary>
                 <itunes:duration>10:29</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Шутка</title>
@@ -3211,7 +3211,7 @@
                 
                 <itunes:summary><![CDATA[Шутка by Дарья]]></itunes:summary>
                 <itunes:duration>09:46</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Прятки</title>
@@ -3229,7 +3229,7 @@
                 
                 <itunes:summary><![CDATA[Прятки by Дарья]]></itunes:summary>
                 <itunes:duration>10:17</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Мама</title>
@@ -3247,7 +3247,7 @@
                 
                 <itunes:summary><![CDATA[Мама by Дарья]]></itunes:summary>
                 <itunes:duration>08:05</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Серое вещество (2часть)</title>
@@ -3265,7 +3265,7 @@
                 
                 <itunes:summary><![CDATA[Простите за задержку выпуска, небольшой отпуск застопорил процесс…]]></itunes:summary>
                 <itunes:duration>08:33</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Серое вещество (1 часть)</title>
@@ -3283,7 +3283,7 @@
                 
                 <itunes:summary><![CDATA[Серое вещество (1 часть) by Дарья]]></itunes:summary>
                 <itunes:duration>09:10</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Я боюсь</title>
@@ -3301,7 +3301,7 @@
                 
                 <itunes:summary><![CDATA[Я боюсь by Дарья]]></itunes:summary>
                 <itunes:duration>09:00</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Чужие дети</title>
@@ -3319,7 +3319,7 @@
                 
                 <itunes:summary><![CDATA[Чужие дети by Дарья]]></itunes:summary>
                 <itunes:duration>06:49</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Кровавый сожитель</title>
@@ -3337,7 +3337,7 @@
                 
                 <itunes:summary><![CDATA[Кровавый сожитель by Дарья]]></itunes:summary>
                 <itunes:duration>17:26</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Борщ</title>
@@ -3355,7 +3355,7 @@
                 
                 <itunes:summary><![CDATA[Борщ by Дарья]]></itunes:summary>
                 <itunes:duration>03:34</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Подарок старого барона</title>
@@ -3373,7 +3373,7 @@
                 
                 <itunes:summary><![CDATA[Подарок старого барона by Дарья]]></itunes:summary>
                 <itunes:duration>07:16</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Чёрные яблоки</title>
@@ -3391,7 +3391,7 @@
                 
                 <itunes:summary><![CDATA[Чёрные яблоки by Дарья]]></itunes:summary>
                 <itunes:duration>06:59</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Чёртов кот</title>
@@ -3409,7 +3409,7 @@
                 
                 <itunes:summary><![CDATA[Чёртов кот by Дарья]]></itunes:summary>
                 <itunes:duration>02:20</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Игра</title>
@@ -3429,7 +3429,7 @@
                 <itunes:summary><![CDATA[Игра затянулась…
 Автор: Александр Подольский]]></itunes:summary>
                 <itunes:duration>06:32</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
                     <item>
                 <title>Давно ты здесь прячешься?</title>
@@ -3447,7 +3447,7 @@
                 
                 <itunes:summary><![CDATA[Давно ты здесь прячешься? by Дарья]]></itunes:summary>
                 <itunes:duration>05:06</itunes:duration>
-                <itunes:explicit>True</itunes:explicit>
+                <itunes:explicit>true</itunes:explicit>
                             </item>
             </channel>
 </rss>
