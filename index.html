@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="./DATA/Logo.png">
 
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Special+Elite&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=IM+Fell+English:ital@0;1&family=Special+Elite&display=swap');
   *{margin:0;padding:0;box-sizing:border-box}
   :root{--app-width:100vw;--app-height:100vh;--app-offset-top:0px}
   @supports (height:100dvh){:root{--app-height:100dvh}}
@@ -68,12 +68,13 @@
   @keyframes starLaunchFlare{0%{transform:translate(-50%,-50%) scale(1);opacity:.55}30%{transform:translate(-50%,-50%) scale(6.4);opacity:1}68%{transform:translate(-50%,-50%) scale(2);opacity:.86}100%{transform:translate(-50%,-50%) scale(1);opacity:.5}}
   @keyframes starAbsorbCore{0%{transform:translate(-50%,-50%) scale(1.25);opacity:1}48%{transform:translate(-50%,-50%) scale(6.4);opacity:1}100%{transform:translate(-50%,-50%) scale(.08);opacity:0}}
   @keyframes starAbsorbRing{0%{transform:translate(-50%,-50%) scale(1);opacity:1}58%{transform:translate(-50%,-50%) scale(2.3);opacity:1}100%{transform:translate(-50%,-50%) scale(.08);opacity:0}}
-  .star-core{position:absolute;top:50%;left:50%;width:var(--core-size,8px);height:var(--core-size,8px);border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 0 10px 3px rgba(255,255,255,.95), 0 0 32px 10px rgba(255,255,255,.28);animation:twinkle var(--pulse-dur,3s) ease-in-out infinite;animation-delay:var(--pulse-delay,0s);transition:transform .35s ease, box-shadow .35s ease;z-index:2}
+  .star-light-center{position:absolute;left:50%;top:50%;width:0;height:0;pointer-events:none;z-index:2}
+  .star-core{position:absolute;top:0;left:0;width:var(--core-size,8px);height:var(--core-size,8px);border-radius:50%;background:#fff;transform:translate(-50%,-50%);transform-origin:50% 50%;box-shadow:0 0 10px 3px rgba(255,255,255,.95), 0 0 32px 10px rgba(255,255,255,.28);animation:twinkle var(--pulse-dur,3s) ease-in-out infinite;animation-delay:var(--pulse-delay,0s);transition:transform .35s ease, box-shadow .35s ease;z-index:2}
   @keyframes twinkle{0%,100%{opacity:.45}50%{opacity:1}}
   .star:hover .star-core{transform:translate(-50%,-50%) scale(1.7);box-shadow:0 0 16px 6px rgba(255,255,255,1), 0 0 52px 18px rgba(255,255,255,.5)}
-  .star-flare{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);animation:twinkle var(--pulse-dur,3s) ease-in-out infinite;animation-delay:var(--pulse-delay,0s);pointer-events:none;opacity:.5;transition:opacity .35s ease;z-index:1}
-  .star-flare.h{width:var(--flare-w,44px);height:1px;background:radial-gradient(ellipse at center, rgba(255,255,255,.9) 0%, rgba(255,255,255,0) 78%)}
-  .star-flare.v{width:1px;height:var(--flare-w,44px);background:radial-gradient(ellipse at center, rgba(255,255,255,.9) 0%, rgba(255,255,255,0) 78%)}
+  .star-flare{position:absolute;top:0;left:0;transform:translate(-50%,-50%);transform-origin:50% 50%;animation:twinkle var(--pulse-dur,3s) ease-in-out infinite;animation-delay:var(--pulse-delay,0s);pointer-events:none;opacity:.76;filter:drop-shadow(0 0 2px rgba(255,255,255,.42));transition:opacity .35s ease;z-index:1}
+  .star-flare.h{width:var(--flare-w,52px);height:1px;background:radial-gradient(ellipse at center,rgba(255,255,255,1) 0%,rgba(255,255,255,.66) 28%,rgba(255,255,255,0) 82%)}
+  .star-flare.v{width:1px;height:var(--flare-w,52px);background:radial-gradient(ellipse at center,rgba(255,255,255,1) 0%,rgba(255,255,255,.66) 28%,rgba(255,255,255,0) 82%)}
   .star:hover .star-flare{opacity:1}
 
   .star-ring{
@@ -152,7 +153,6 @@
   .quickMenuItem{display:flex;align-items:center;gap:11px;width:100%;min-height:42px;padding:9px 11px;border:0;border-radius:6px;background:transparent;color:#d0d2df;text-align:left;font-family:'IM Fell English',Georgia,serif;font-size:14px;letter-spacing:.035em;cursor:pointer;transition:background .18s ease,color .18s ease}
   .quickMenuItem:hover,.quickMenuItem:focus-visible{background:rgba(255,255,255,.08);color:#fff;outline:none}
   .quickMenuItem + .quickMenuItem{border-top:1px solid rgba(255,255,255,.045)}
-  #muteBtn.muted .quickMenuIcon{opacity:.45}
   .quickMenuIcon{width:17px;min-width:17px;height:18px;display:grid;place-items:center;color:rgba(190,199,225,.72);font-family:Georgia,serif;font-size:17px}
   @media (min-width:1200px){
   }
@@ -313,18 +313,6 @@
   .extGo:hover{border-color:#fff;color:#fff;box-shadow:0 0 34px rgba(255,255,255,.22);letter-spacing:.46em}
   .extCancel{margin-top:18px;font-family:'IM Fell English', Georgia, serif;font-weight:400;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.28);cursor:pointer;transition:color .25s ease}
   .extCancel:hover{color:rgba(255,255,255,.65)}
-  #ageGate{position:fixed;inset:0;z-index:400;background:#000;opacity:1;transition:opacity .55s ease;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:20px;overscroll-behavior:contain}
-  #ageGate.hide{opacity:0;pointer-events:none}
-  .ageInner{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:540px;margin:0 auto;min-height:100%;justify-content:center;padding:8px 0}
-  .ageBrand{font-family:'Special Elite', 'Courier New', monospace;font-weight:400;font-size:clamp(16px, 4vw, 21px);letter-spacing:.5em;text-indent:.5em;text-transform:uppercase;color:#f3eff8;margin-bottom:14px;text-shadow:0 0 30px rgba(255,255,255,.18)}
-  .ageTagline{font-family:'IM Fell English', Georgia, serif;font-weight:400;font-style:italic;font-size:clamp(15px, 3.8vw, 18px);letter-spacing:.04em;color:#b8b2c5;line-height:1.5;margin-bottom:18px;max-width:400px}
-  .ageBig{font-family:'Special Elite', 'Courier New', monospace;font-weight:400;font-size:clamp(52px, 11vw, 72px);line-height:.9;color:#fff;letter-spacing:.02em;margin-bottom:24px;text-shadow:0 0 60px rgba(255,255,255,.2);user-select:none}
-  .ageBody{font-family:'IM Fell English', Georgia, serif;font-weight:400;font-size:clamp(13px, 3.3vw, 14.5px);line-height:1.6;color:#b8b2c5;display:flex;flex-direction:column;gap:10px;margin-bottom:26px;text-align:justify;text-align-last:center;hyphens:auto;max-width:460px}
-  .ageBody p{text-align:justify;text-align-last:center}
-  .ageBody strong{color:#eae6f2;font-weight:600}
-  .ageEnter{padding:14px 60px;background:transparent;border:1px solid rgba(255,255,255,.4);color:#eae6f2;font-family:'Special Elite', 'Courier New', monospace;font-weight:400;font-size:12px;letter-spacing:.48em;text-indent:.48em;text-transform:uppercase;cursor:pointer;transition:color .3s ease, border-color .3s ease, box-shadow .3s ease, letter-spacing .3s ease;border-radius:2px;-webkit-tap-highlight-color:transparent}
-  .ageEnter:hover{color:#fff;border-color:#fff;box-shadow:0 0 50px rgba(255,255,255,.24);letter-spacing:.56em}
-  .ageEnter:active{box-shadow:0 0 30px rgba(255,255,255,.35), inset 0 0 26px rgba(255,255,255,.1)}
   #newReleaseIntro{position:fixed;inset:0;z-index:320;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,rgba(38,34,43,.58) 0%,rgba(7,6,10,.78) 54%,rgba(0,0,0,.88) 100%);backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);opacity:0;visibility:hidden;pointer-events:none;perspective:1100px;}
   #newReleaseIntro.show{opacity:1;visibility:visible;pointer-events:auto;}
   .newReleaseSpace{position:absolute;inset:-20%;background-image:radial-gradient(1px 1px at 12% 22%,rgba(255,255,255,.72) 50%,transparent 100%),radial-gradient(1.5px 1.5px at 75% 18%,rgba(255,255,255,.64) 50%,transparent 100%),radial-gradient(1px 1px at 82% 73%,rgba(255,255,255,.6) 50%,transparent 100%),radial-gradient(1px 1px at 34% 82%,rgba(255,255,255,.55) 50%,transparent 100%),radial-gradient(1px 1px at 56% 11%,rgba(255,255,255,.46) 50%,transparent 100%),radial-gradient(1px 1px at 19% 66%,rgba(255,255,255,.44) 50%,transparent 100%);opacity:.7;}
@@ -351,8 +339,6 @@
   .tutorial-demo-proxy{position:fixed!important;z-index:258!important;pointer-events:none!important;opacity:1!important;transition:none!important;animation:none!important;overflow:visible!important;will-change:left,top,transform,opacity;}
   .tutorial-demo-proxy .star-core,.tutorial-demo-proxy .star-flare{animation:none!important}
   @keyframes tutorialStarGuidePulse{0%,100%{opacity:.72;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.55)}}
-  html.site-fullscreen-fallback,html.site-fullscreen-fallback body{width:100%;height:100%;overflow:hidden}
-  html.site-fullscreen-fallback body{position:fixed;inset:0;height:100dvh}
   @media (max-width:768px){
     .grain{animation:none}
     #playerOverlay{backdrop-filter:none;-webkit-backdrop-filter:none;background:radial-gradient(circle at 50% 42%, rgba(16,16,20,.94) 0%, rgba(0,0,0,.985) 72%)}
@@ -365,8 +351,8 @@
     #sky{transition:transform .78s cubic-bezier(.22,.72,.2,1)}
     .star-core{box-shadow:0 0 8px 2px rgba(255,255,255,.9), 0 0 20px 6px rgba(255,255,255,.22)}
     .star:hover .star-core{box-shadow:0 0 12px 3px rgba(255,255,255,.95), 0 0 32px 10px rgba(255,255,255,.3)}
-    .star-flare{animation:none;opacity:.55}
-    .star:hover .star-flare{opacity:.55}
+    .star-flare{animation:none;opacity:.72;filter:drop-shadow(0 0 2px rgba(255,255,255,.36))}
+    .star:hover .star-flare{opacity:.72}
     .star-ring{filter:none}
     .star.active .star-ring{filter:none}
   }
@@ -401,13 +387,6 @@
     .mini-title{font-size:13px}
     .star.drag-proxy .star-ring{filter:none}
     .dropzone.hover{box-shadow:0 0 22px rgba(255,255,255,.28),inset 0 0 18px rgba(255,255,255,.12)}
-    #ageGate{padding:18px 16px}
-    .ageBrand{font-size:15px;letter-spacing:.4em;text-indent:.4em;margin-bottom:12px}
-    .ageTagline{font-size:13.5px;margin-bottom:16px;max-width:300px}
-    .ageBig{margin-bottom:20px}
-    .ageBody{font-size:12.5px;gap:9px;margin-bottom:22px;line-height:1.55}
-    .ageEnter{padding:13px 50px;font-size:11px;letter-spacing:.44em;text-indent:.44em}
-    .ageEnter:hover{letter-spacing:.5em}
     .infoCard{padding:38px 24px 30px}
     .infoHeading{font-size:14px;margin-bottom:22px}
     .info-line{font-size:14px}
@@ -463,9 +442,119 @@
   .page.ui-paused .star-flare,
   .page.ui-paused .star.unplayed::before,
   .page.ui-paused .star.searched::after{animation-play-state:paused!important}
+
+  #startupLoader{
+    position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;
+    overflow:hidden;background:#000;opacity:1;visibility:visible;pointer-events:auto;
+    transition:opacity .78s ease,visibility .78s ease;
+  }
+  #startupLoader.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+  .startupLoaderMark{width:min(90vw,820px);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:translateY(-1.5vh)}
+  .startupLoaderTitle{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 0 15px rgba(255,255,255,.08))}
+  .startupWordStroke{fill:none;stroke:#f6f5f7;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1200;stroke-dashoffset:1200}
+  .startupLoaderUnderline{display:block;width:min(72%,600px);height:auto;margin-top:3px;overflow:visible}
+  .startupLoaderUnderline path{fill:none;stroke:#f3f2f5;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1200;stroke-dashoffset:1200;filter:drop-shadow(0 0 3px rgba(255,255,255,.18))}
+  .startupLoaderAge{margin-top:5px;color:rgba(248,247,250,.94);font-family:'Caveat','Segoe Print','Comic Sans MS',cursive;font-size:clamp(27px,4vw,39px);font-weight:600;line-height:1;letter-spacing:.12em;opacity:0;transform:translateY(7px);text-shadow:0 0 12px rgba(255,255,255,.08)}
+  @media(max-width:640px){
+    .startupLoaderMark{width:94vw;transform:translateY(-2vh)}
+    .startupLoaderUnderline{width:76%;margin-top:1px}
+    .startupLoaderUnderline path{stroke-width:2.2}
+    .startupLoaderAge{font-size:32px;margin-top:4px}
+  }
+
 </style>
 </head>
 <body>
+<div id="startupLoader" aria-hidden="true">
+  <div class="startupLoaderMark">
+    <svg class="startupLoaderTitle" viewBox="0 0 820 180" role="img" aria-label="Страшилки">
+      <path class="startupWordStroke" d="M126 116 C112 128 92 136 70 129 C40 119 25 94 29 66 C33 38 55 22 83 23 C106 24 122 39 128 57"/>
+      <path class="startupWordStroke" d="M143 111 C151 95 157 74 164 62 C172 49 181 55 181 72 L181 112 C188 91 197 69 210 66 C223 64 226 86 226 112 C234 111 241 108 248 103"/>
+      <g transform="translate(-19 0)">
+      <path class="startupWordStroke" d="M292 64 C291 89 290 120 287 157"/>
+      <path class="startupWordStroke" d="M292 75 C304 59 325 60 333 76 C340 91 329 105 313 106 C303 107 296 99 292 91"/>
+      <path class="startupWordStroke" d="M363 111 C349 110 344 94 351 80 C359 64 377 65 385 81 C392 96 382 112 369 113 C359 114 353 105 355 94 C358 79 369 69 388 67 C386 87 390 105 401 112"/>
+      <path class="startupWordStroke" d="M414 67 C414 82 415 99 418 112 C427 112 438 85 444 68 C449 87 450 103 454 112 C463 112 475 84 481 68 C486 83 487 102 489 112 C495 112 500 110 505 106"/>
+      <path class="startupWordStroke" d="M520 68 C520 83 521 98 524 112 C533 111 545 82 552 68 C556 84 558 102 561 112 C568 112 573 109 578 105"/>
+      <path class="startupWordStroke" d="M590 112 C599 97 606 78 613 68 C620 57 628 64 630 78 C632 91 634 105 645 112"/>
+      <path class="startupWordStroke" d="M665 66 C664 81 665 98 668 112 M667 91 C679 83 692 74 702 65 M670 90 C682 99 693 109 704 116"/>
+      <path class="startupWordStroke" d="M724 68 C724 84 725 98 728 113 C737 108 750 81 756 68 C760 85 762 102 765 112 C771 111 776 108 781 104"/>
+      </g>
+    </svg>
+    <svg class="startupLoaderUnderline" viewBox="0 0 620 32" aria-hidden="true">
+      <path d="M5 22 C47 13 76 25 119 18 S194 13 241 19 S321 26 369 17 S450 11 498 18 S574 24 615 12"/>
+    </svg>
+    <div class="startupLoaderAge">18+</div>
+  </div>
+</div>
+<script>
+(function(){
+  const loader = document.getElementById('startupLoader');
+  if (!loader) return;
+  const wordStrokes = Array.from(loader.querySelectorAll('.startupWordStroke'));
+  const underline = loader.querySelector('.startupLoaderUnderline path');
+  const age = loader.querySelector('.startupLoaderAge');
+  let animationStartedAt = 0;
+  let animationDuration = 0;
+  const fontReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+  const startAnimation = Promise.race([
+    fontReady.catch(() => {}),
+    new Promise(resolve => setTimeout(resolve, 250))
+  ]).then(() => {
+    animationStartedAt = performance.now();
+    let delay = 120;
+    wordStrokes.forEach((path, index) => {
+      let length = 0;
+      try { length = path.getTotalLength(); } catch (e) {}
+      if (!length) return;
+      path.style.strokeDasharray = String(length);
+      path.style.strokeDashoffset = String(length);
+      const duration = Math.max(110, Math.min(205, length * .82));
+      path.animate(
+        [{ strokeDashoffset:length }, { strokeDashoffset:0 }],
+        { duration, delay, easing:'cubic-bezier(.42,0,.24,1)', fill:'forwards' }
+      );
+      delay += duration + (index === 0 ? 24 : 10);
+    });
+    if (underline) {
+      let length = 0;
+      try { length = underline.getTotalLength(); } catch (e) {}
+      if (length) {
+        underline.style.strokeDasharray = String(length);
+        underline.style.strokeDashoffset = String(length);
+        const duration = 480;
+        underline.animate(
+          [{ strokeDashoffset:length }, { strokeDashoffset:0 }],
+          { duration, delay:delay + 35, easing:'cubic-bezier(.48,.04,.22,1)', fill:'forwards' }
+        );
+        delay += duration + 60;
+      }
+    }
+    if (age) {
+      age.animate(
+        [{ opacity:0, transform:'translateY(8px)' }, { opacity:1, transform:'translateY(0)' }],
+        { duration:300, delay, easing:'ease-out', fill:'forwards' }
+      );
+      delay += 300;
+    }
+    animationDuration = delay + 150;
+  });
+  let completed = false;
+  window.finishStartupLoader = async function(){
+    if (completed) return;
+    completed = true;
+    await startAnimation;
+    const minimum = Math.max(2400, animationDuration);
+    const remaining = Math.max(0, minimum - (performance.now() - animationStartedAt));
+    if (remaining) await new Promise(resolve => setTimeout(resolve, remaining));
+    loader.classList.add('is-leaving');
+    setTimeout(() => loader.remove(), 850);
+  };
+  setTimeout(() => {
+    if (!completed) window.finishStartupLoader();
+  }, 10500);
+})();
+</script>
 <div id="bg" aria-hidden="true"></div>
 <div id="dragTrail" aria-hidden="true"></div>
 <div class="grain"></div>
@@ -491,10 +580,8 @@
   <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="1.65" fill="currentColor"/><circle cx="12" cy="12" r="1.65" fill="currentColor"/><circle cx="12" cy="19" r="1.65" fill="currentColor"/></svg>
 </button>
 <div id="quickMenu" aria-hidden="true">
-  <button class="quickMenuItem" id="muteBtn" type="button" aria-label="Отключить фоновый звук"><span class="quickMenuIcon" aria-hidden="true">♫</span><span id="muteMenuLabel">Отключить звук фона</span></button>
   <button class="quickMenuItem" id="menuInfoBtn" type="button"><span class="quickMenuIcon" aria-hidden="true">i</span><span>Информация</span></button>
   <button class="quickMenuItem" id="markAllPlayedBtn" type="button"><span class="quickMenuIcon" aria-hidden="true">✓</span><span>Отметить все прослушанным</span></button>
-  <button class="quickMenuItem" id="fullscreenBtn" type="button" aria-label="На весь экран"><span class="quickMenuIcon" aria-hidden="true">⛶</span><span id="fullscreenMenuLabel">На весь экран</span></button>
 </div>
 <div id="toastContainer" aria-live="polite"></div>
 <div class="dropzone" id="dropzone"><div class="dropzone-label">отпустите<br>здесь</div></div>
@@ -564,19 +651,6 @@
     <circle class="tutorial-dot-halo" cx="32" cy="32" r="16"/>
     <circle class="tutorial-dot-core" cx="32" cy="32" r="9.5"/>
   </svg>
-</div>
-<div id="ageGate" role="dialog" aria-modal="true">
-  <div class="ageInner">
-    <div class="ageBrand">Страшилки</div>
-    <div class="ageTagline">Эти истории вас немного напугают или заинтригуют.</div>
-    <div class="ageBig">18+</div>
-    <div class="ageBody">
-      <p>Подкаст «Страшилки» является произведением художественной литературы. Все персонажи, события и места вымышлены, любые совпадения случайны.</p>
-      <p>Содержание может включать нецензурную лексику, сцены насилия и смерти, упоминания психических расстройств и иные тяжёлые темы. Прослушивание не рекомендовано лицам с повышенной чувствительностью.</p>
-      <p>Нажимая «Войти», вы подтверждаете, что вам есть 18 лет, и принимаете эти условия.</p>
-    </div>
-    <button class="ageEnter" id="ageEnterBtn">Войти</button>
-  </div>
 </div>
 <script>
 
@@ -667,10 +741,6 @@ const miniPlayIcon = document.getElementById('miniPlayIcon');
 const infoPanel = document.getElementById('infoPanel');
 const infoContent = document.getElementById('infoContent');
 const quickMenu = document.getElementById('quickMenu');
-const muteBtn = document.getElementById('muteBtn');
-const muteMenuLabel = document.getElementById('muteMenuLabel');
-const fullscreenBtn = document.getElementById('fullscreenBtn');
-const fullscreenMenuLabel = document.getElementById('fullscreenMenuLabel');
 const externalWarning = document.getElementById('externalWarning');
 const extUrl = document.getElementById('extUrl');
 const searchBox = document.getElementById('searchBox');
@@ -734,7 +804,6 @@ const ICON_PLAY = '<path d="M8 5v14l11-7z"/>';
 const ICON_PAUSE = '<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>';
 const ICON_LOADING = '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="13 41" stroke-linecap="round" class="spinner-circle"/>';
 
-let ageGateActive = true;
 let searchOpen = false;
 let searchInputTimer = 0;
 let activeSuggestionResults = [];
@@ -1158,7 +1227,7 @@ function tutorialWasEverCompleted(){
 }
 function releaseDelay(ms){ return new Promise(resolve => setTimeout(resolve, ms)); }
 async function maybeStartNewReleaseIntro(){
-  if (!pendingNewRelease || newReleaseIntroRunning || newReleaseShownThisSession || ageGateActive || document.hidden) return;
+  if (!pendingNewRelease || newReleaseIntroRunning || newReleaseShownThisSession || document.hidden) return;
   if (!tutorialWasEverCompleted()) return;
   if (tutorialIsActive() && tutorialStage !== 'done') return;
   const episodeIndex = EPISODES.findIndex(ep => ep.folderKey === pendingNewRelease.key);
@@ -1229,7 +1298,7 @@ async function maybeStartNewReleaseIntro(){
 }
 
 function maybeStartTutorial(){
-  if (ageGateActive || !EPISODES.length) return;
+  if (!EPISODES.length) return;
   if (pendingNewRelease && tutorialWasEverCompleted() && !newReleaseShownThisSession) {
     maybeStartNewReleaseIntro();
     return;
@@ -1317,6 +1386,7 @@ const PODCAST_FEED_LOCAL_URL = new URL('./DATA/podcast-feed.xml', document.baseU
 const PODCAST_FEED_CHECK_INTERVAL = 5 * 60 * 1000;
 let podcastFeedMeta = { title: 'Страшилки', description: '', coverUrl: '' };
 let podcastFeedError = '';
+let debugEpisodesActive = false;
 let podcastFeedCheckTimer = 0;
 let podcastFeedCheckInProgress = false;
 
@@ -1525,11 +1595,12 @@ async function fetchPodcastFeed(){
 }
 
 async function refreshPodcastFeedFromSource(showInitialError){
-  if (podcastFeedCheckInProgress) return false;
+  if (debugEpisodesActive || podcastFeedCheckInProgress) return false;
   podcastFeedCheckInProgress = true;
 
   try {
     const feed = await fetchPodcastFeed();
+    if (debugEpisodesActive) return false;
     if (!feed || !Array.isArray(feed.episodes) || !feed.episodes.length) {
       throw new Error('RSS feed has no episodes');
     }
@@ -1608,8 +1679,6 @@ function applyPodcastFeedMetadata(feed){
     coverUrl: feed.coverUrl || (feed.episodes[0] && feed.episodes[0].coverUrl) || ''
   };
   document.title = podcastFeedMeta.title;
-  const brand = document.querySelector('.ageBrand');
-  if (brand) brand.textContent = podcastFeedMeta.title;
   const infoParts = [podcastFeedMeta.title, podcastFeedMeta.description].filter(Boolean);
   podcastFeedInfoText = infoParts.join('\n\n');
   podcastInfoText = podcastFeedInfoText;
@@ -1637,9 +1706,10 @@ function computePageSizes(total){
   let remaining = total;
   const vw = innerWidth;
   let minS, maxS;
-  if (vw >= 1300) { minS = 7; maxS = 11; }
-  else if (vw >= 1000) { minS = 6; maxS = 10; }
-  else if (vw >= 700) { minS = 5; maxS = 9; }
+  if (vw >= 1600) { minS = 17; maxS = 23; }
+  else if (vw >= 1300) { minS = 15; maxS = 21; }
+  else if (vw >= 1000) { minS = 13; maxS = 18; }
+  else if (vw >= 700) { minS = 10; maxS = 14; }
   else { minS = 4; maxS = 7; }
   while (remaining > 0) {
     const range = maxS - minS + 1;
@@ -1841,7 +1911,7 @@ function createStarEl(ep, idx, pos){
   star.style.setProperty('--pulse-dur', (2.4 + Math.random() * 3.2).toFixed(2) + 's');
   star.style.setProperty('--pulse-delay', (Math.random() * 4).toFixed(2) + 's');
   star.style.setProperty('--core-size', (6 + Math.random() * 4.5).toFixed(1) + 'px');
-  star.style.setProperty('--flare-w', (36 + Math.random() * 22).toFixed(0) + 'px');
+  star.style.setProperty('--flare-w', (42 + Math.random() * 20).toFixed(0) + 'px');
   star.setAttribute('aria-label', ep.title);
   if (!playedSet.has(ep.folderKey)) star.classList.add('unplayed');
 
@@ -1859,9 +1929,11 @@ function createStarEl(ep, idx, pos){
                 ' a ' + radius + ' ' + radius + ' 0 1 1 0 ' + (radius * 2);
 
   star.innerHTML =
-    '<span class="star-flare h"></span>' +
-    '<span class="star-flare v"></span>' +
-    '<span class="star-core"></span>' +
+    '<span class="star-light-center" aria-hidden="true">' +
+      '<span class="star-flare h"></span>' +
+      '<span class="star-flare v"></span>' +
+      '<span class="star-core"></span>' +
+    '</span>' +
     '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="star-ring" viewBox="0 0 ' + ringSize + ' ' + ringSize + '" style="width:' + ringSize + 'px;height:' + ringSize + 'px" aria-hidden="true">' +
       '<defs><path id="' + pathId + '" d="' + pathD + '"/></defs>' +
       '<text class="ring-text" font-size="' + fontSize + '" letter-spacing="' + letterSpacing + '">' +
@@ -2056,7 +2128,7 @@ function installPodcastFeed(feed, options){
     restoreLastPlayed();
   }
   if (current >= 0) renderEpisodePage(getPageForIndex(current));
-  detectNewEpisodeRelease();
+  if (!settings.debug) detectNewEpisodeRelease();
   updateActiveStars();
   preloadPageCovers(currentPage);
   updatePageMap();
@@ -2081,6 +2153,73 @@ async function buildSky(){
   await refreshPodcastFeedFromSource(true);
   startPodcastFeedMonitoring(false);
 }
+const DEBUG_EPISODE_LIMIT = 200;
+function parseDebugEpisodeCommand(value){
+  const match = String(value || '').trim().match(/^Example_EP(\d+)$/i);
+  if (!match) return null;
+  const count = Number(match[1]);
+  return Number.isSafeInteger(count) && count >= 1 && count <= DEBUG_EPISODE_LIMIT ? count : 0;
+}
+function resetPlaybackForDebug(){
+  resolveToken++;
+  audioPreloadGeneration++;
+  if (previousPreloadTimer) clearTimeout(previousPreloadTimer);
+  previousPreloadTimer = null;
+  playing = false;
+  wantsToPlay = false;
+  current = -1;
+  elapsed = 0;
+  loadedIndex = -1;
+  episodeAudio = null;
+  for (const audio of episodeAudioPool.values()) clearAudio(audio);
+  episodeAudioPool.clear();
+  setLoading(false);
+  miniPlayer.classList.remove('show');
+  overlay.classList.remove('show');
+  updateFullUI();
+  updateMiniUI();
+  updateProgress();
+  updateIcons();
+  updateShuffleIcon();
+  updateRepeatIcon();
+}
+function createDebugEpisodes(count){
+  const total = Math.max(1, Math.min(DEBUG_EPISODE_LIMIT, Math.floor(Number(count) || 0)));
+  debugEpisodesActive = true;
+  clearSearchedState();
+  closeSearch(true);
+  closeQuickMenu(true);
+  resetPlaybackForDebug();
+  shuffleOn = false;
+  shuffleOrder = [];
+  shufflePosition = 0;
+  updateShuffleIcon();
+  const coverUrl = podcastFeedMeta.coverUrl || './DATA/Logo.png';
+  const episodes = Array.from({length:total}, (_, index) => {
+    const number = index + 1;
+    const title = 'Example_EP' + number;
+    return {
+      folderKey: 'debug-example-episode-' + number,
+      folderName: title,
+      title,
+      audioUrl: '',
+      coverUrl,
+      dur: 0,
+      published: '',
+      description: 'Тестовый выпуск №' + number,
+      resolved: true
+    };
+  });
+  installPodcastFeed({
+    title: podcastFeedMeta.title || 'Страшилки',
+    description: podcastFeedMeta.description || '',
+    coverUrl,
+    episodes
+  }, {debug:true});
+  currentPage = 0;
+  showToast('Создано ' + total + ' тестовых выпусков', 2400);
+}
+
 function restoreLastPlayed(){
   const key = getLastPlayed();
   if (!key) return;
@@ -2144,74 +2283,12 @@ function showToast(text, duration){
   return el;
 }
 
-document.getElementById('ageEnterBtn').addEventListener('click', () => {
-  applySavedFullscreenOnEnter();
-  startAmbient();
-  const g = document.getElementById('ageGate');
-  g.classList.add('hide');
-  tutorialStartRequested = shouldShowSkyHint();
-  setTimeout(() => {
-    g.remove();
-    ageGateActive = false;
-    if (podcastFeedError) showToast(podcastFeedError, 4500);
-    maybeStartTutorial();
-  }, 600);
-});
-
-let ambientActive = false;
-let ambientAudio = null;
 let releaseSoundAudio = null;
 let releaseSoundActive = false;
 let releaseSoundPreloadPromise = null;
 let releaseSoundObjectUrl = null;
 const RELEASE_SOUND_CACHE = 'strashilki-audio-v1';
 const RELEASE_SOUND_PATH = 'DATA/Falling.mp3';
-let ambientGeneration = 0;
-let ambientQueue = [];
-let ambientQueuePosition = 0;
-let ambientFailedTracks = new Set();
-let lastAmbientTrack = -1;
-let ambientMuted = (function(){
-  try { return localStorage.getItem('ambientMuted') === '1'; }
-  catch(e) { return false; }
-})();
-
-function shuffleArray(items){
-  const result = items.slice();
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [result[i], result[j]] = [result[j], result[i]];
-  }
-  return result;
-}
-
-function fadeVolume(audio, target, duration, onDone){
-  if (!audio) return;
-  audio._fadeToken = (audio._fadeToken || 0) + 1;
-  const token = audio._fadeToken;
-  const start = Number.isFinite(audio.volume) ? audio.volume : 0;
-  const startedAt = performance.now();
-  const step = now => {
-    if (audio._fadeToken !== token) return;
-    const progress = Math.min(1, (now - startedAt) / Math.max(1, duration));
-    try { audio.volume = Math.max(0, Math.min(1, start + (target - start) * progress)); }
-    catch(e) { return; }
-    if (progress < 1) requestAnimationFrame(step);
-    else if (onDone) onDone();
-  };
-  requestAnimationFrame(step);
-}
-
-function updateMuteIcon(){
-  if (!muteBtn || !muteMenuLabel) return;
-  muteMenuLabel.textContent = ambientMuted ? 'Включить звук фона' : 'Отключить звук фона';
-  muteBtn.setAttribute('aria-label', ambientMuted ? 'Включить фоновый звук' : 'Отключить фоновый звук');
-  muteBtn.classList.toggle('muted', ambientMuted);
-}
-
-function ambientShouldPlay(){
-  return ambientActive && !ambientMuted && !playing && !releaseSoundActive;
-}
 
 function preloadNewReleaseSound(){
   if (releaseSoundPreloadPromise) return releaseSoundPreloadPromise;
@@ -2257,18 +2334,12 @@ function preloadNewReleaseSound(){
 
 async function playNewReleaseSound(){
   releaseSoundActive = true;
-  if (ambientAudio) {
-    ambientAudio._fadeToken = (ambientAudio._fadeToken || 0) + 1;
-    ambientAudio._ambientFadingOut = false;
-    try { ambientAudio.volume = 0; ambientAudio.pause(); } catch(e) {}
-  }
   try { await preloadNewReleaseSound(); } catch(e) {}
   if (!releaseSoundAudio) releaseSoundAudio = new Audio(RELEASE_SOUND_PATH);
   const sound = releaseSoundAudio;
   const finish = () => {
     if (sound !== releaseSoundAudio || !releaseSoundActive) return;
     releaseSoundActive = false;
-    applyAmbientState();
   };
   sound.onended = finish;
   sound.onerror = finish;
@@ -2283,158 +2354,7 @@ async function playNewReleaseSound(){
   }
 }
 
-function applyAmbientState(){
-  const audio = ambientAudio;
-  if (!audio) return;
-  const shouldPlay = ambientShouldPlay();
-  if (!shouldPlay) {
-    if (audio._ambientPlayPending) return;
-    if (audio.paused) {
-      audio._ambientFadingOut = false;
-      try { audio.volume = 0; } catch(e) {}
-      return;
-    }
-    if (audio._ambientFadingOut) return;
-    audio._ambientFadingOut = true;
-    fadeVolume(audio, 0, 450, () => {
-      audio._ambientFadingOut = false;
-      if (audio !== ambientAudio) return;
-      try {
-        audio.pause();
-        audio.volume = 0;
-      } catch(e) {}
-      if (ambientShouldPlay()) applyAmbientState();
-    });
-    return;
-  }
-  if (audio._ambientFadingOut) return;
-  if (audio.paused) {
-    if (audio._ambientPlayPending) return;
-    audio._ambientPlayPending = true;
-    try { audio.volume = 0; } catch(e) {}
-    let playResult;
-    try { playResult = audio.play(); }
-    catch(e) {
-      audio._ambientPlayPending = false;
-      return;
-    }
-    Promise.resolve(playResult).then(() => {
-      audio._ambientPlayPending = false;
-      if (audio !== ambientAudio) {
-        try { audio.pause(); } catch(e) {}
-        return;
-      }
-      if (!ambientShouldPlay()) {
-        applyAmbientState();
-        return;
-      }
-      fadeVolume(audio, 0.12, 900);
-    }).catch(error => {
-      audio._ambientPlayPending = false;
-      if (error && error.name === 'AbortError' && audio === ambientAudio && ambientShouldPlay()) {
-        applyAmbientState();
-      }
-    });
-  } else {
-    fadeVolume(audio, 0.12, 900);
-  }
-}
 
-function getNextAmbientTrack(){
-  if (ambientQueuePosition >= ambientQueue.length) {
-    const available = [];
-    for (let track = 1; track <= 10; track++) {
-      if (!ambientFailedTracks.has(track)) available.push(track);
-    }
-    if (!available.length) return -1;
-    ambientQueue = shuffleArray(available);
-    if (ambientQueue.length > 1 && ambientQueue[0] === lastAmbientTrack) {
-      const swap = 1 + Math.floor(Math.random() * (ambientQueue.length - 1));
-      [ambientQueue[0], ambientQueue[swap]] = [ambientQueue[swap], ambientQueue[0]];
-    }
-    ambientQueuePosition = 0;
-  }
-  return ambientQueue[ambientQueuePosition++];
-}
-
-function playAmbientTrack(trackNumber){
-  if (!ambientActive) return;
-  const generation = ++ambientGeneration;
-  const audio = new Audio();
-  audio.preload = 'auto';
-  audio.src = 'DATA/' + trackNumber + '.mp3';
-  audio.volume = 0;
-  let failed = false;
-  const fail = () => {
-    if (failed || generation !== ambientGeneration) return;
-    failed = true;
-    ambientFailedTracks.add(trackNumber);
-    if (ambientAudio === audio) ambientAudio = null;
-    try { audio.pause(); audio.removeAttribute('src'); audio.load(); } catch(e) {}
-    playAmbientFromQueue();
-  };
-  audio.onerror = fail;
-  audio.onended = () => {
-    if (generation !== ambientGeneration || ambientAudio !== audio || !ambientActive) return;
-    ambientAudio = null;
-    playAmbientFromQueue();
-  };
-  ambientAudio = audio;
-  let playResult;
-  try { playResult = audio.play(); }
-  catch(e) { fail(); return; }
-  Promise.resolve(playResult).then(() => {
-    if (failed || generation !== ambientGeneration || ambientAudio !== audio || !ambientActive) {
-      try { audio.pause(); } catch(e) {}
-      return;
-    }
-    lastAmbientTrack = trackNumber;
-    applyAmbientState();
-  }).catch(error => {
-    if (generation !== ambientGeneration || ambientAudio !== audio) return;
-    if (error && error.name === 'AbortError') {
-      if (ambientShouldPlay()) applyAmbientState();
-      return;
-    }
-    fail();
-  });
-}
-
-function playAmbientFromQueue(){
-  if (!ambientActive) return;
-  const nextTrack = getNextAmbientTrack();
-  if (nextTrack < 0) {
-    ambientActive = false;
-    ambientAudio = null;
-    return;
-  }
-  playAmbientTrack(nextTrack);
-}
-
-function startAmbient(){
-  if (ambientActive) {
-    applyAmbientState();
-    return;
-  }
-  ambientActive = true;
-  ambientFailedTracks.clear();
-  ambientQueue = shuffleArray(Array.from({length:10}, (_, index) => index + 1));
-  ambientQueuePosition = 0;
-  playAmbientFromQueue();
-}
-
-function toggleMute(){
-  ambientMuted = !ambientMuted;
-  try { localStorage.setItem('ambientMuted', ambientMuted ? '1' : '0'); } catch(e) {}
-  updateMuteIcon();
-  applyAmbientState();
-}
-
-muteBtn.addEventListener('click', () => {
-  if (tutorialIsActive() && tutorialStage !== 'pages') return;
-  toggleMute();
-  closeQuickMenu();
-});
 
 let podcastInfoText = '';
 let podcastFeedInfoText = '';
@@ -2527,90 +2447,6 @@ function closeQuickMenu(skipPerformanceSync){
   infoBtn.setAttribute('aria-expanded','false');
   if (wasOpen && !skipPerformanceSync) syncUIPerformanceState();
 }
-const SITE_FULLSCREEN_PREF_KEY = 'siteFullscreenEnabled_v1';
-function getSavedFullscreenPreference(){
-  try { return localStorage.getItem(SITE_FULLSCREEN_PREF_KEY) === '1'; }
-  catch (e) { return false; }
-}
-function saveFullscreenPreference(enabled){
-  try { localStorage.setItem(SITE_FULLSCREEN_PREF_KEY, enabled ? '1' : '0'); }
-  catch (e) {}
-}
-function getNativeFullscreenElement(){
-  return document.fullscreenElement || document.webkitFullscreenElement || document.msFullscreenElement || null;
-}
-function isSiteFullscreen(){
-  return !!getNativeFullscreenElement() || document.documentElement.classList.contains('site-fullscreen-fallback');
-}
-function updateFullscreenMenuLabel(){
-  const active = isSiteFullscreen();
-  if (fullscreenMenuLabel) fullscreenMenuLabel.textContent = active ? 'Выйти из полного экрана' : 'На весь экран';
-  if (fullscreenBtn) fullscreenBtn.setAttribute('aria-label', active ? 'Выйти из полноэкранного режима' : 'На весь экран');
-}
-function applySavedFullscreenOnEnter(){
-  const root = document.documentElement;
-  if (!getSavedFullscreenPreference()) {
-    root.classList.remove('site-fullscreen-fallback');
-    const exit = document.exitFullscreen || document.webkitExitFullscreen || document.msExitFullscreen;
-    if (getNativeFullscreenElement() && exit) {
-      try { Promise.resolve(exit.call(document)).catch(() => {}); }
-      catch (e) {}
-    }
-    updateFullscreenMenuLabel();
-    return;
-  }
-  if (isSiteFullscreen()) {
-    updateFullscreenMenuLabel();
-    return;
-  }
-  const request = root.requestFullscreen || root.webkitRequestFullscreen || root.msRequestFullscreen;
-  if (request) {
-    try {
-      const result = request.call(root);
-      root.classList.remove('site-fullscreen-fallback');
-      Promise.resolve(result).then(updateFullscreenMenuLabel).catch(() => {
-        root.classList.add('site-fullscreen-fallback');
-        updateFullscreenMenuLabel();
-      });
-    } catch (e) {
-      root.classList.add('site-fullscreen-fallback');
-      updateFullscreenMenuLabel();
-    }
-  } else {
-    root.classList.add('site-fullscreen-fallback');
-    updateFullscreenMenuLabel();
-  }
-}
-async function toggleSiteFullscreen(){
-  const root = document.documentElement;
-  const enable = !isSiteFullscreen();
-  saveFullscreenPreference(enable);
-  if (!enable) {
-    const exit = document.exitFullscreen || document.webkitExitFullscreen || document.msExitFullscreen;
-    if (getNativeFullscreenElement() && exit) {
-      try { await Promise.resolve(exit.call(document)); }
-      catch (e) { showToast('не удалось закрыть полноэкранный режим', 2000); }
-    }
-    root.classList.remove('site-fullscreen-fallback');
-  } else {
-    const request = root.requestFullscreen || root.webkitRequestFullscreen || root.msRequestFullscreen;
-    if (request) {
-      try {
-        await Promise.resolve(request.call(root));
-        root.classList.remove('site-fullscreen-fallback');
-      } catch (e) {
-        root.classList.add('site-fullscreen-fallback');
-      }
-    } else {
-      root.classList.add('site-fullscreen-fallback');
-    }
-  }
-  updateFullscreenMenuLabel();
-  closeQuickMenu();
-}
-document.addEventListener('fullscreenchange', updateFullscreenMenuLabel);
-document.addEventListener('webkitfullscreenchange', updateFullscreenMenuLabel);
-document.addEventListener('MSFullscreenChange', updateFullscreenMenuLabel);
 function openQuickMenu(){
   quickMenu.setAttribute('aria-hidden','false');
   quickMenu.classList.add('show');
@@ -2648,11 +2484,6 @@ function syncPanelMiniPlayer(){
 }
 
 infoBtn.addEventListener('click', toggleQuickMenu);
-fullscreenBtn.addEventListener('click', () => {
-  if (tutorialIsActive() && tutorialStage !== 'pages') return;
-  toggleSiteFullscreen();
-});
-updateFullscreenMenuLabel();
 document.getElementById('menuInfoBtn').addEventListener('click', () => {
   if (tutorialIsActive() && tutorialStage !== 'pages') return;
   closeQuickMenu();
@@ -2839,6 +2670,18 @@ function fillSuggestionViewport(){
 function renderSuggestions(rawQuery){
   const q = sanitizeSearchQuery(rawQuery).trim();
   searchSuggestions.replaceChildren();
+  const debugCount = parseDebugEpisodeCommand(q);
+  if (debugCount !== null) {
+    const command = document.createElement('div');
+    command.className = 'suggestion';
+    command.textContent = debugCount > 0
+      ? 'Создать ' + debugCount + ' тестовых выпусков'
+      : 'Допустимое число выпусков: 1–' + DEBUG_EPISODE_LIMIT;
+    if (debugCount > 0) command.dataset.debugCount = String(debugCount);
+    searchSuggestions.appendChild(command);
+    searchSuggestions.classList.add('show');
+    return;
+  }
   searchSuggestions.scrollTop = 0;
   activeSuggestionResults = getSuggestions(q);
   renderedSuggestionCount = 0;
@@ -2908,6 +2751,10 @@ searchSuggestions.addEventListener('scroll', () => {
 searchSuggestions.addEventListener('click', (e) => {
   const el = e.target.closest('.suggestion');
   if (!el || el.classList.contains('no-results')) return;
+  if (el.dataset.debugCount) {
+    createDebugEpisodes(Number(el.dataset.debugCount));
+    return;
+  }
   const idx = parseInt(el.dataset.index, 10);
   if (isNaN(idx)) return;
   searchInput.value = EPISODES[idx].title;
@@ -3040,6 +2887,12 @@ function showMapArrow(starEl){
 }
 function performSearch(rawQuery, preferredIndex){
   const originalRaw = String(rawQuery ?? '');
+  const debugCount = parseDebugEpisodeCommand(originalRaw);
+  if (debugCount !== null) {
+    if (debugCount > 0) createDebugEpisodes(debugCount);
+    else showToast('Допустимое число тестовых выпусков: 1–' + DEBUG_EPISODE_LIMIT, 2400);
+    return;
+  }
   if (originalRaw === 'localStorage_RST') {
     closeSearch();
     try {
@@ -3076,7 +2929,6 @@ function performSearch(rawQuery, preferredIndex){
   setTimeout(() => { starEl.classList.remove('searched'); }, 6000);
 }
 
-const ambientStars = [];
 const spheres = [];
 function drawBg(){}
 
@@ -3220,7 +3072,6 @@ function attachEpisodeAudioEvents(index, audio){
     wantsToPlay = false;
     setLoading(false);
     updateIcons();
-    applyAmbientState();
     showToast('ошибка воспроизведения', 2500);
   });
   audio.addEventListener('playing', () => {
@@ -3228,8 +3079,7 @@ function attachEpisodeAudioEvents(index, audio){
       playing = true;
       setLoading(false);
       updateIcons();
-      applyAmbientState();
-      if (audio._neighborWarmStartedFor !== index) {
+        if (audio._neighborWarmStartedFor !== index) {
         audio._neighborWarmStartedFor = index;
         refreshAudioPreloadPool(true);
       }
@@ -3448,7 +3298,6 @@ async function play(){
   playing = true;
   setLoading(true);
   updateIcons();
-  applyAmbientState();
   markPlayed(ep.folderKey);
   saveLastPlayed(ep.folderKey);
 
@@ -3458,7 +3307,6 @@ async function play(){
     wantsToPlay = false;
     setLoading(false);
     updateIcons();
-    applyAmbientState();
     return;
   }
 
@@ -3468,7 +3316,6 @@ async function play(){
     wantsToPlay = false;
     setLoading(false);
     updateIcons();
-    applyAmbientState();
     return;
   }
   if (audio.error) {
@@ -3495,15 +3342,13 @@ async function play(){
     playing = true;
     setLoading(false);
     updateIcons();
-    applyAmbientState();
   } catch(e) {
     if (current === index && episodeAudio === audio && playToken === resolveToken) {
       playing = false;
       wantsToPlay = false;
       setLoading(false);
       updateIcons();
-      applyAmbientState();
-    }
+      }
   }
 }
 
@@ -3515,7 +3360,6 @@ function pause(){
   savePositionForCurrent();
   playing = false;
   updateIcons();
-  applyAmbientState();
 }
 
 function finish(){
@@ -3527,7 +3371,6 @@ function finish(){
   elapsed = 0;
   updateProgress();
   updateIcons();
-  applyAmbientState();
 }
 
 function buildShuffleOrder(startIndex){
@@ -4638,7 +4481,6 @@ miniPlayBtn.addEventListener('click', (e) => {
 });
 
 document.addEventListener('keydown', (e) => {
-  if (ageGateActive) return;
   if (e.key === 'Escape') {
     if (quickMenu.classList.contains('show')) { closeQuickMenu(); return; }
     if (pageMapPanel.classList.contains('show')) { closePageMap(); return; }
@@ -4664,7 +4506,7 @@ const WHEEL_STEP_COOLDOWN = 145;
 const WHEEL_IDLE_RESET = 190;
 window.addEventListener('wheel', (e) => {
   if (tutorialIsActive() && tutorialStage !== 'swipe') return;
-  if (ageGateActive || overlay.classList.contains('show') ||
+  if (overlay.classList.contains('show') ||
       infoPanel.classList.contains('show') || externalWarning.classList.contains('show') ||
       searchOpen || pageMapPanel.classList.contains('show') || dragState || e.ctrlKey) return;
 
@@ -4716,7 +4558,7 @@ window.addEventListener('touchstart', (e) => {
     if (tutorialStage !== 'swipe' || !skyWrap.contains(e.target) || (e.target.closest && e.target.closest('.star'))) return;
   }
   if (pageMapPanel.classList.contains('show')) return;
-  if (ageGateActive || overlay.classList.contains('show') ||
+  if (overlay.classList.contains('show') ||
       infoPanel.classList.contains('show') || externalWarning.classList.contains('show') ||
       searchOpen || dragState) return;
   if (miniPlayer.contains(e.target) || pageMapPanel.contains(e.target) || pageNavBtn.contains(e.target) ||
@@ -4838,7 +4680,7 @@ document.addEventListener('visibilitychange', () => {
 });
 window.addEventListener('pageshow', (event) => {
   if (!document.hidden) { updateSkyPageGeometry(); refreshStarRingLayout(); syncUIPerformanceState(); }
-  if (event.persisted && TUTORIAL_MODE === 0 && !ageGateActive && EPISODES.length) {
+  if (event.persisted && TUTORIAL_MODE === 0 && EPISODES.length) {
     cancelTutorialMotion(true);
     tutorialCompletedThisSession = false;
     tutorialStage = 'idle';
@@ -4910,7 +4752,7 @@ function removeMissingAppServiceWorker(){
 async function init(){
   updateAppViewportMetrics();
   resize();
-  updateMuteIcon();
+  tutorialStartRequested = shouldShowSkyHint();
   preloadNewReleaseSound();
   updateIcons();
   updateRepeatIcon();
@@ -4920,7 +4762,12 @@ async function init(){
   loadPositions();
   syncUIPerformanceState();
   removeMissingAppServiceWorker();
-  buildSky();
+  const skyLoad = buildSky();
+  await Promise.race([
+    Promise.resolve(skyLoad).catch(() => {}),
+    new Promise(resolve => setTimeout(resolve, 5200))
+  ]);
+  if (window.finishStartupLoader) await window.finishStartupLoader();
 }
 
 init();
